@@ -153,6 +153,7 @@ public class CLIwSQL {
         }
     }
 
+    //main
     public static void main(String[] args) throws SQLException {
         CLIwSQL user = new CLIwSQL();
         Scanner input = new Scanner(System.in);
